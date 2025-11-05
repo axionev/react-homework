@@ -1,0 +1,35 @@
+import React, { use, useState } from "react";
+
+const Inputs = () => {
+    const [name, setName] = useState("");
+    const [lastName, setLastName] = useState("");
+    const [age, setAge] = useState("18")
+
+    return (
+        <div>
+            <h2>Your Name is:</h2>
+            <input type="text"
+                placeholder="Enter Your Name"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+            />
+            <input type="text"
+                placeholder="Enter Your Last Name"
+                value={lastName}
+                onChange={(e) => setLastName(e.target.value)}
+            />
+<input type="text" 
+placeholder="Enter Your Age"
+value={age}
+onChange={(e) => setAge(e.target.value)}
+
+/>
+        </div>
+    )
+}
+
+export default Inputs
+
+
+
+//napravi komponenta so states da ima 3 inputi, name, lastName i age i za site ti trebaat states znaci ti trebaat 3 states
